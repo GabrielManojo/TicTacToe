@@ -1,0 +1,59 @@
+
+/* Tic Tac Toe styles */
+.game {
+  display: flex;
+  flex-direction: row;
+}
+
+.game-board {
+  margin-right: 20px;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  background: #fff;
+  border: 1px solid #999;
+  float: left;
+  font-size: 48px; /* Increased font size */
+  font-weight: bold;
+  line-height: 68px; /* Adjusted line height */
+  height: 68px; /* Increased height */
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 68px; /* Increased width */
+}
+
+.square:focus {
+  outline: none;
+}
+
+.kbd-navigation .square:focus {
+  background: #ddd;
+}
+
+.game-info {
+  margin-left: 20px;
+}
+
+.status {
+  margin-bottom: 10px;
+}
+
+.winner {
+  font-size: 48px;
+  font-weight: bold;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.loser {
+  font-size: 48px;
+  font-weight: bold;
+  color: red;
+  margin-bottom: 10px;
+}
